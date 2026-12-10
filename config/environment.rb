@@ -2,7 +2,8 @@ require "./app"
 
 configure do
   # GitHub pages deployment
-  set(:public_folder, "./")
+  set :public_folder, File.expand_path("../public", __dir__)
+  set :static, true
 
   # To open .html.erb files, need to register them
   Tilt.register(Tilt::ERBTemplate, "html.erb")
