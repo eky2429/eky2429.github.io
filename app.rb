@@ -3,7 +3,7 @@ require "sinatra/reloader"
 require 'erb'
 require_relative 'projects'
 
-set :public_folder, File.join(__dir__, "public")
+set :public_folder, File.expand_path("public", __dir__)
 set :static, true
 
 #Called to reload the projec when changes were made...
